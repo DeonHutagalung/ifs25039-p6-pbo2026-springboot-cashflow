@@ -1,0 +1,123 @@
+/* ====== Kursor pointer untuk semua kontrol interaktif ====== */
+html {
+    --lumo-clickable-cursor: pointer;
+}
+
+vaadin-button,
+vaadin-menu-bar-button,
+vaadin-menu-bar-item,
+vaadin-context-menu-item,
+vaadin-tab,
+vaadin-drawer-toggle,
+vaadin-upload-button,
+vaadin-side-nav-item::part(item),
+vaadin-grid-sorter,
+vaadin-grid-sorter::part(content),
+a[router-link],
+vaadin-avatar {
+    cursor: pointer;
+}
+
+vaadin-button[disabled],
+vaadin-menu-bar-button[disabled],
+vaadin-menu-bar-item[disabled],
+vaadin-context-menu-item[disabled],
+vaadin-tab[disabled],
+vaadin-drawer-toggle[disabled],
+vaadin-upload-button[disabled] {
+    cursor: not-allowed;
+}
+
+/* ====== Header & footer modal ====== */
+.cf-dialog::part(header) {
+    background: #2563EB;
+    color: #FFFFFF;
+}
+
+.cf-dialog::part(title) {
+    color: #FFFFFF;
+}
+
+.cf-dialog::part(header-content) {
+    color: #FFFFFF;
+}
+
+.cf-dialog [slot="header-content"] vaadin-button,
+.cf-dialog [slot="title"] {
+    color: #FFFFFF;
+}
+
+.cf-dialog-badge {
+    background: rgba(255, 255, 255, 0.2) !important;
+    color: #FFFFFF !important;
+}
+
+.cf-dialog::part(footer) {
+    background: #F3F4F6;
+    border-top: 1px solid #D1D5DB;
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+}
+
+/* ====== Loading indicator glowing bar (atas layar) ====== */
+.v-loading-indicator {
+    height: 4px !important;
+    background: linear-gradient(90deg, transparent, #2563EB, #60A5FA, #2563EB, transparent) !important;
+    background-size: 200% 100% !important;
+    box-shadow: 0 0 10px 2px rgba(37, 99, 235, 0.6);
+    animation: cf-glow 1.2s linear infinite;
+}
+
+@keyframes cf-glow {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+/* ====== Kartu & halaman ====== */
+.cf-card {
+    background: var(--lumo-base-color, #FFFFFF);
+    border: 1px solid var(--lumo-contrast-10pct, #E5E7EB);
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+    padding: 1rem 1.25rem;
+    box-sizing: border-box;
+}
+
+.cf-card-title {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.cf-stat {
+    flex: 1 1 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.cf-stat-label {
+    font-size: var(--lumo-font-size-s, 0.875rem);
+    color: var(--lumo-secondary-text-color, #6B7280);
+}
+
+.cf-stat-value {
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.cf-grid {
+    height: calc(100vh - 360px);
+    min-height: 320px;
+}
+
+.cf-app-title {
+    font-size: 1.25rem !important;
+    margin: 0 !important;
+}
+
+.cf-login-wrap {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #EFF6FF, #DBEAFE);
+}
