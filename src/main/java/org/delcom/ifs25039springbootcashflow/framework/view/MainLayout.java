@@ -45,6 +45,7 @@ public class MainLayout extends AppLayout implements BeforeEnterObserver {
         root.getSubMenu().addItem("Keluar", e -> logout());
 
         HorizontalLayout header = new HorizontalLayout(new DrawerToggle(), title, menu);
+        header.getElement().setAttribute("role", "banner");
         header.setWidthFull();
         header.setAlignItems(FlexComponent.Alignment.CENTER);
         header.expand(title);

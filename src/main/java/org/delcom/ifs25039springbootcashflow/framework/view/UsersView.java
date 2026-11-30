@@ -28,6 +28,7 @@ public class UsersView extends VerticalLayout implements BeforeEnterObserver {
     public UsersView(IUserRepository userRepository, UserUseCase userUseCase) {
         this.viewer = AuthSession.currentUser(userRepository);
         setSizeFull();
+        getElement().setAttribute("role", "main");
         if (viewer == null || viewer.getRole() != Role.ADMIN) {
             return;
         }

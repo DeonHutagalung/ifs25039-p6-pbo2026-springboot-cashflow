@@ -28,6 +28,7 @@ import java.io.IOException;
 public class ProfileView extends VerticalLayout {
 
     public ProfileView(IUserRepository userRepository, UserUseCase userUseCase, FileStorage storage) {
+        getElement().setAttribute("role", "main");
         User user = AuthSession.currentUser(userRepository);
         if (user == null) {
             return;

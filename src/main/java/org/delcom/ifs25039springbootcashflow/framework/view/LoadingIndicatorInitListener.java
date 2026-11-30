@@ -19,5 +19,6 @@ public class LoadingIndicatorInitListener implements VaadinServiceInitListener {
         config.setFirstDelay(150);
         config.setSecondDelay(600);
         config.setThirdDelay(1500);
+        ui.getPage().executeJs("document.documentElement.lang = 'id'");
     }
 }

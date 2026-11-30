@@ -44,6 +44,7 @@ public class UserTransactionsView extends VerticalLayout implements HasUrlParame
         this.presenter = presenter;
         this.storage = storage;
         setSizeFull();
+        getElement().setAttribute("role", "main");
     }
 
     private boolean isAdmin() {

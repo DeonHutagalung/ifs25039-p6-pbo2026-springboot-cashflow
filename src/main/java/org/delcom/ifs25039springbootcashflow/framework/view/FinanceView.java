@@ -19,6 +19,7 @@ public class FinanceView extends VerticalLayout {
     public FinanceView(IUserRepository userRepository, FinanceUseCase finance, FinanceAiUseCase financeAi,
                        FinancePresenter presenter, FileStorage storage) {
         setSizeFull();
+        getElement().setAttribute("role", "main");
         User user = AuthSession.currentUser(userRepository);
         if (user == null) {
             return; // MainLayout.beforeEnter akan mengalihkan ke /login
