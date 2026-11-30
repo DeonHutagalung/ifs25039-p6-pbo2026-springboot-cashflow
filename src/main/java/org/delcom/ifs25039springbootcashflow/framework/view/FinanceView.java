@@ -9,10 +9,12 @@ import org.delcom.ifs25039springbootcashflow.usecase.FinanceAiUseCase;
 import org.delcom.ifs25039springbootcashflow.usecase.FinanceUseCase;
 import com.vaadin.flow.component.orderedlayout.VerticalLayout;
 import com.vaadin.flow.router.PageTitle;
+import com.vaadin.flow.router.RouteAlias;
 import com.vaadin.flow.router.Route;
 
 /** Dashboard transaksi milik akun yang login (USER & ADMIN). */
 @Route(value = "", layout = MainLayout.class)
+@RouteAlias(value = "dashboard", layout = MainLayout.class)
 @PageTitle("Transaksi | Cashflow")
 public class FinanceView extends VerticalLayout {
 
