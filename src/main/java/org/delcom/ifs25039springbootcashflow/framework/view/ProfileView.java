@@ -18,14 +18,12 @@ import com.vaadin.flow.component.textfield.TextField;
 import com.vaadin.flow.component.upload.Upload;
 import com.vaadin.flow.component.upload.receivers.MemoryBuffer;
 import com.vaadin.flow.router.PageTitle;
-import com.vaadin.flow.router.RouteAlias;
 import com.vaadin.flow.router.Route;
 
 import java.io.IOException;
 
 /** Pengaturan profil: nama, password, foto. */
 @Route(value = "profile", layout = MainLayout.class)
-@RouteAlias(value = "settings", layout = MainLayout.class)
 @PageTitle("Profil | Cashflow")
 public class ProfileView extends VerticalLayout {
 
